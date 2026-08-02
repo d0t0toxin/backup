@@ -1,0 +1,79 @@
+body {
+  --file-line-width: 900px;
+}
+
+/* H2 - red */
+.markdown-source-view.mod-cm6 .cm-header-2,
+.markdown-preview-view h2 {
+  color: #e00707;
+}
+
+/* H3 - orange */
+.markdown-source-view.mod-cm6 .cm-header-3,
+.markdown-preview-view h3 {
+  color: #de8b04;
+}
+
+/* H4 - green */
+.markdown-source-view.mod-cm6 .cm-header-4,	
+.markdown-preview-view h4 {
+  color: #04b321;
+}
+
+/* Inline code - light mode */
+.theme-light .markdown-source-view.mod-cm6 .cm-inline-code,
+.theme-light .markdown-preview-view code:not(pre code) {
+  color: #e63946;
+  background-color: #EEEEEC;
+}
+
+/* Inline code - dark mode */
+.theme-dark .markdown-source-view.mod-cm6 .cm-inline-code,
+.theme-dark .markdown-preview-view code:not(pre code) {
+  color: #e2775e;
+  background-color: #272725;
+} 
+
+/* Bold text - purple */
+.markdown-source-view.mod-cm6 .cm-strong,
+.markdown-preview-view strong {
+  color: #9d4edd;
+}
+
+/* Italic text - pink */
+.markdown-source-view.mod-cm6 .cm-em,
+.markdown-preview-view em {
+  color: #ff6fb1;
+}
+
+/* Light mode - background only */
+.theme-light .markdown-source-view.mod-cm6 .HyperMD-codeblock,
+.theme-light .markdown-preview-view pre {
+  background-color: #EEEEEC;
+}
+
+/* Dark mode - background only */
+.theme-dark .markdown-source-view.mod-cm6 .HyperMD-codeblock,
+.theme-dark .markdown-preview-view pre {
+  background-color: #252524;
+}
+
+/* Reset rounding on individual lines (edit mode) */
+.markdown-source-view.mod-cm6 .HyperMD-codeblock {
+  border-radius: 0 !important;
+}
+
+/* Round only first/last line (edit mode) */
+.markdown-source-view.mod-cm6 .HyperMD-codeblock-begin {
+  border-top-left-radius: 10px !important;
+  border-top-right-radius: 10px !important;
+}
+.markdown-source-view.mod-cm6 .HyperMD-codeblock-end {
+  border-bottom-left-radius: 10px !important;
+  border-bottom-right-radius: 10px !important;
+}
+
+/* Reading mode - whole block is one element, round it directly */
+.markdown-preview-view pre {
+  border-radius: 10px !important;
+}
