@@ -1,0 +1,8 @@
+#!/bin/bash
+java \
+--add-opens=java.desktop/javax.swing=ALL-UNNAMED \
+--add-opens=java.base/java.lang=ALL-UNNAMED \
+--add-opens=java.base/jdk.internal.org.objectweb.asm=ALL-UNNAMED \
+--add-opens=java.base/jdk.internal.org.objectweb.asm.tree=ALL-UNNAMED \
+--add-opens=java.base/jdk.internal.org.objectweb.asm.Opcodes=ALL-UNNAMED \
+-javaagent:/home/d0t0/.burp/loader.jar -noverify -jar /home/d0t0/.burp/burpsuite_desktop_v2026.10.1.jar &
